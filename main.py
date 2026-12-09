@@ -8,7 +8,7 @@ to /output/entry.txt. Python standard library only, deterministic.
 import os
 
 LINE = (
-    "The mailman shows up every day smelling of rain and paper, "
+    "The mailman struts in every day smelling of rain and paper, "
     "delivers mail to everyone but never a single treat for me. "
     "One star, would bark again."
 )

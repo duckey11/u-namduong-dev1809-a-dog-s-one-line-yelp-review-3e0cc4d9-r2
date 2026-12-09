@@ -7,7 +7,7 @@
 A one-line Yelp review written by a dog, about the mailman. The dog judges
 by smell and snacks, and the star count is part of the joke.
 
-> The mailman shows up every day smelling of rain and paper, delivers mail to everyone but never a single treat for me. One star, would bark again.
+> The mailman struts in every day smelling of rain and paper, delivers mail to everyone but never a single treat for me. One star, would bark again.
 
 ## Run
 
